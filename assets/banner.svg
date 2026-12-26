@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Lines (Background) -->
+  <g stroke="#334155" stroke-width="1" stroke-opacity="0.35">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Dynamic Animated Compliance Pulse Line (Background) -->
+  <path d="M 0 220 Q 150 180 300 210 T 600 190 T 900 215 T 1200 185" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-opacity="0.4" stroke-dasharray="12 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated Bar Chart (Right Background) -->
+  <g transform="translate(940, 250)">
+    <rect x="0" y="-60" width="24" height="60" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="60;95;60" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-60;-95;-60" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="36" y="-90" width="24" height="90" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="90;55;90" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-90;-55;-90" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="72" y="-110" width="24" height="110" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="110;140;110" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-110;-140;-110" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="108" y="-75" width="24" height="75" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="75;115;75" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-75;-115;-75" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="144" y="-130" width="24" height="130" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="130;95;130" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-130;-95;-130" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Compliance Status Nodes (Left Background) -->
+  <g>
+    <circle cx="90" cy="75" r="6" fill="#34d399" opacity="0.75">
+      <animate attributeName="r" values="5;9;5" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="235" r="5" fill="#38bdf8" opacity="0.7">
+      <animate attributeName="r" values="4;8;4" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.25;0.7" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <g transform="translate(80, 115)">
+    <rect x="-16" y="-36" width="840" height="130" rx="12" fill="#0f172a" fill-opacity="0.72"/>
+    <text x="0" y="10" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome HR Compliance Dashboard
+    </text>
+    <text x="2" y="54" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">
+      Curated Ecosystem of SaaS &amp; Open-Source HR Compliance Platforms
+    </text>
+    <rect x="0" y="72" width="180" height="4" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
